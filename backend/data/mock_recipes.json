@@ -1,0 +1,125 @@
+[
+  {
+    "id": 1,
+    "title": "Avocado Toast with Chili Flakes",
+    "category": "Breakfast",
+    "image_url": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27400%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%25%27%20stop-color%3D%27%23f97316%27/%3E%3Cstop%20offset%3D%27100%25%27%20stop-color%3D%27%2322c55e%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%27600%27%20height%3D%27400%27%20fill%3D%27url(%23g)%27/%3E%3Ctext%20x%3D%2750%25%27%20y%3D%2750%25%27%20dominant-baseline%3D%27middle%27%20text-anchor%3D%27middle%27%20font-family%3D%27Arial%27%20font-size%3D%2728%27%20fill%3D%27white%27%3ERecipe%20Image%3C/text%3E%3C/svg%3E",
+    "prep_minutes": 12,
+    "difficulty": "Easy",
+    "portions": 2,
+    "ingredients": [
+      { "text": "2 slices sourdough bread" },
+      { "text": "1 ripe avocado" },
+      { "text": "1 tbsp olive oil" },
+      { "text": "1/2 lemon (juice)" },
+      { "text": "Salt to taste" },
+      { "text": "Chili flakes to taste" },
+      { "text": "Black pepper to taste" }
+    ],
+    "steps": [
+      "Toast the bread until golden.",
+      "Mash avocado with olive oil and lemon juice; season with salt and pepper.",
+      "Spread avocado mixture over toast.",
+      "Finish with chili flakes and serve immediately."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Lemon Garlic Chicken",
+    "category": "Main Course",
+    "image_url": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27400%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%25%27%20stop-color%3D%27%23f97316%27/%3E%3Cstop%20offset%3D%27100%25%27%20stop-color%3D%27%2322c55e%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%27600%27%20height%3D%27400%27%20fill%3D%27url(%23g)%27/%3E%3Ctext%20x%3D%2750%25%27%20y%3D%2750%25%27%20dominant-baseline%3D%27middle%27%20text-anchor%3D%27middle%27%20font-family%3D%27Arial%27%20font-size%3D%2728%27%20fill%3D%27white%27%3ERecipe%20Image%3C/text%3E%3C/svg%3E",
+    "prep_minutes": 35,
+    "difficulty": "Medium",
+    "portions": 4,
+    "ingredients": [
+      { "text": "1.5 lb chicken thighs" },
+      { "text": "3 cloves garlic (minced)" },
+      { "text": "1 lemon (zest + juice)" },
+      { "text": "2 tbsp olive oil" },
+      { "text": "1/2 cup chicken broth" },
+      { "text": "1 tsp dried oregano" },
+      { "text": "Salt and pepper to taste" }
+    ],
+    "steps": [
+      "Season chicken with salt, pepper, and oregano.",
+      "Sear chicken in olive oil until browned on both sides.",
+      "Add garlic and cook for 30 seconds; stir in lemon zest and juice.",
+      "Pour in chicken broth and simmer until chicken is cooked through.",
+      "Taste and adjust seasoning; serve with sauce."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Creamy Tomato Basil Pasta",
+    "category": "Main Course",
+    "image_url": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27400%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%25%27%20stop-color%3D%27%23f97316%27/%3E%3Cstop%20offset%3D%27100%25%27%20stop-color%3D%27%2322c55e%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%27600%27%20height%3D%27400%27%20fill%3D%27url(%23g)%27/%3E%3Ctext%20x%3D%2750%25%27%20y%3D%2750%25%27%20dominant-baseline%3D%27middle%27%20text-anchor%3D%27middle%27%20font-family%3D%27Arial%27%20font-size%3D%2728%27%20fill%3D%27white%27%3ERecipe%20Image%3C/text%3E%3C/svg%3E",
+    "prep_minutes": 25,
+    "difficulty": "Easy",
+    "portions": 4,
+    "ingredients": [
+      { "text": "12 oz pasta (penne or spaghetti)" },
+      { "text": "2 tbsp olive oil" },
+      { "text": "1 small onion (diced)" },
+      { "text": "3 cloves garlic (minced)" },
+      { "text": "1 can (14 oz) crushed tomatoes" },
+      { "text": "1/2 cup heavy cream" },
+      { "text": "1/4 cup chopped basil" },
+      { "text": "Salt, pepper, and parmesan (to serve)" }
+    ],
+    "steps": [
+      "Boil pasta in salted water until al dente; reserve 1/2 cup pasta water.",
+      "Sauté onion in olive oil until translucent, then add garlic for 30 seconds.",
+      "Stir in crushed tomatoes and simmer 8 minutes; season to taste.",
+      "Lower heat and add heavy cream and basil.",
+      "Add pasta and a splash of reserved pasta water; toss until glossy.",
+      "Serve with parmesan."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Chocolate Lava Mug Cake",
+    "category": "Desserts",
+    "image_url": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27400%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%25%27%20stop-color%3D%27%23f97316%27/%3E%3Cstop%20offset%3D%27100%25%27%20stop-color%3D%27%2322c55e%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%27600%27%20height%3D%27400%27%20fill%3D%27url(%23g)%27/%3E%3Ctext%20x%3D%2750%25%27%20y%3D%2750%25%27%20dominant-baseline%3D%27middle%27%20text-anchor%3D%27middle%27%20font-family%3D%27Arial%27%20font-size%3D%2728%27%20fill%3D%27white%27%3ERecipe%20Image%3C/text%3E%3C/svg%3E",
+    "prep_minutes": 9,
+    "difficulty": "Easy",
+    "portions": 1,
+    "ingredients": [
+      { "text": "1/4 cup chocolate chips" },
+      { "text": "1 tbsp butter" },
+      { "text": "1 tbsp brown sugar" },
+      { "text": "1 egg yolk" },
+      { "text": "2 tbsp flour" },
+      { "text": "Pinch of salt" }
+    ],
+    "steps": [
+      "Microwave butter and chocolate chips until melted, stirring every 20 seconds.",
+      "Whisk in brown sugar and egg yolk until smooth.",
+      "Fold in flour and salt just until combined.",
+      "Cook in a microwave for 35-50 seconds (watch closely).",
+      "Let rest 1 minute, then invert or scoop out and serve warm."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Honey Yogurt Parfait with Berries",
+    "category": "Desserts",
+    "image_url": "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27400%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%25%27%20stop-color%3D%27%23f97316%27/%3E%3Cstop%20offset%3D%27100%25%27%20stop-color%3D%27%2322c55e%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%27600%27%20height%3D%27400%27%20fill%3D%27url(%23g)%27/%3E%3Ctext%20x%3D%2750%25%27%20y%3D%2750%25%27%20dominant-baseline%3D%27middle%27%20text-anchor%3D%27middle%27%20font-family%3D%27Arial%27%20font-size%3D%2728%27%20fill%3D%27white%27%3ERecipe%20Image%3C/text%3E%3C/svg%3E",
+    "prep_minutes": 10,
+    "difficulty": "Easy",
+    "portions": 2,
+    "ingredients": [
+      { "text": "1 cup Greek yogurt" },
+      { "text": "2 tbsp honey" },
+      { "text": "1 tsp vanilla extract" },
+      { "text": "1 cup mixed berries" },
+      { "text": "1/4 cup granola" },
+      { "text": "Pinch of cinnamon (optional)" }
+    ],
+    "steps": [
+      "Stir yogurt with honey and vanilla until creamy and smooth.",
+      "Layer yogurt, berries, and granola in two glasses.",
+      "Top with extra berries and a light sprinkle of cinnamon (optional).",
+      "Serve immediately or refrigerate up to 2 hours."
+    ]
+  }
+]
